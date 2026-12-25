@@ -1,0 +1,10 @@
+{
+  "channel": "log",
+  "webhook_url": "",
+  "ak_id": "",
+  "ak_secret": "",
+  "sign": "",
+  "template": "",
+  "phones": "",
+  "note": "预警默认走每个用户在自选股页面自行配置的飞书群机器人 webhook（存在用户记录 feishu_webhook）；未配置时回退到本全局通道。channel 可选 log / webhook / aliyun，均为备用：log 仅本地记录；webhook 通用 POST JSON；aliyun 阿里云短信（金融类内容受运营商限制，审核可能不通过，默认不启用）。复制本文件为 sms.json 后按需填写，sms.json 已在 .gitignore 中忽略，不会上传。"
+}
